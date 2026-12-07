@@ -51,7 +51,7 @@ Software Engineering, Applied AI/ML, Systems Software, or Research.. Welcome to 
 
 <div align="center">
 
-<a href="mailto:sanchitnipanikar@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/> </a> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://portfolio-three-silk-62.vercel.app/"> <img src="https://skillicons.dev/icons?i=vercel"/> </a> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://linkedin.com/in/sanchit1606"> <img src="https://skillicons.dev/icons?i=linkedin"/> </a>
+<a href="mailto:sanchitnipanikar@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/> </a> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://sanchit1606.vercel.app/"> <img src="https://skillicons.dev/icons?i=vercel"/> </a> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://linkedin.com/in/sanchit1606"> <img src="https://skillicons.dev/icons?i=linkedin"/> </a>
 
 <br>
 
