@@ -34,7 +34,10 @@
 
 > *"You never get a second chance to make a first impression"* - Will Rogers
 
-Hi, I'm **Sanchit** and currently in my final year of bachelors in Computer Engineering from Vishwakarma Institute of Technology, Pune. Welcome to my GitHub profile! 👋
+Hi, I'm **Sanchit** ,Computer Engineering graduate (B.Tech, 2026) with a foundation in Computer Architecture, Operating Systems, Compilers with 
+fundamentals in software development lifecycle (SDLC). Hands-on experience in systems-level GPU compiler optimization, Python-based 
+automation and AI/ML pipelines and full-stack web application development with cloud deployment. Seeking an entry-level role in 
+Software Engineering, Applied AI/ML, Systems Software, or Research.. Welcome to my GitHub profile! 👋
 
 </div>
 
